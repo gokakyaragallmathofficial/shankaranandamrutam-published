@@ -1,0 +1,148 @@
+{
+ "rev": "d52f2c7aca0a",
+ "bases": [
+  "https://cdn.jsdelivr.net/gh/gokakyaragallmathofficial/shankaranandamrutam-published@main/test/{rev}/",
+  "https://raw.githubusercontent.com/gokakyaragallmathofficial/shankaranandamrutam-published/main/test/{rev}/"
+ ],
+ "photos": "https://raw.githubusercontent.com/gokakyaragallmathofficial/shankaranandamrutam-published/main/site/",
+ "files": {
+  "KavyaLahari.json": "ca97130c19e73707c8a4f385d3a299fa04a935ac9639d0f9aeccc463806800f2",
+  "KavyaSudha.json": "8ffa1dde6ea4648d0d4cb29e0928072d05244063d32a6d0be5143e30e317b858",
+  "Kavyamruta.json": "d5fd3b1203e5cf2e668d1afb00551ab9ee628452a7d5e05800d0249803345222",
+  "ParampareHadugalu.json": "ba36918300a701e0efef73319e9f86431c007a99fe95472f7823b9aa7d22a160",
+  "Stuti.json": "7556e6a54983a362560891613c458d3b2ba86c74fda0423eaea290c3c87dadf9",
+  "GuruCharitamruta.json": "f5a2a2315da5ec1101aa1d9ac5355ff47a9eb86d5d2e685c404691b42932e7b0",
+  "i18n/mr/GuruCharitamruta.json": "9a226ec43b7796b508e34436c819569c8e6a0ff2f80e74380d86c41a720a09be",
+  "i18n/hi/GuruCharitamruta.json": "614caebf5d086d26afd350efa28381b640401736b84c902bca3f625a9999f40f",
+  "i18n/en/GuruCharitamruta.json": "ac9aa9c7d112926d355d41072eb0301f9a5eb516cba2b58fafdcfcbc42232ae2",
+  "content.json": "43a72f404f9b3b809b58c87ef1097b47072d42bf9fecb99c3b142dfad5be5424",
+  "i18n/mr/content.json": "19b8d921f7dbe7ea8e4f0525512ea52ebfc3985b4f2ff7b00a5516002099e708",
+  "i18n/hi/content.json": "898e7e92fcc34d4957717b83eb989131d0af8bf7d9b0ee999cd30f5077235026",
+  "i18n/en/content.json": "1e42c84a3f129c4d5562b31341608700fd1e9ce8d772299ae00a153e495a1afe",
+  "utsava.json": "eb3097174eb59c448b0d8a61187b80d7d11fc1186f9f001f64d1db3f787f2723",
+  "seva.json": "9d9ae1a85522888ea28b6c35de479cae66c99490ff120f65d06b59f5f7c2bb62",
+  "contact.json": "a117c407675091d72e94743be0ea8dbb900a7c5c61191a57b107ba2904fb8b5e",
+  "sankalpa.json": "af4a503fc9ef2b882366e88fea0cfabd2a03b8d923c0f2ff43158059cd217bb6",
+  "patrike.json": "385b5349085a61cc1992179eb91e3444a7cd65104aa9b46880371eb9e37114dd",
+  "features.json": "c1e57806832d9632311e19859681a322d5874dca94e5084ba83e7654026f022d",
+  "blessings.json": "0d30a18532f81ca5e1f6ef75e63a9d1e17660a31b1f8d0426136ad09ae0ef0b9",
+  "annadana.json": "10c98c53537508ee0e253316375ac7d548fbc492dd73e4954d6d509345126bef",
+  "media/Screenshot_2025-01-21-15-57-31-48_965bbf4d18d205f782c6b8409c5773a4.jpg": "0c9b6beb75b9c0d4b9257437ca503873088eb8cbbb2ea58f8b6a15fcab99c255",
+  "media/Screenshot_2025-01-22-10-55-27-54_965bbf4d18d205f782c6b8409c5773a4.jpg": "8d158ab0cfa3793ef728fccf0fd99091658a60c0dcbcec780910761919b721e4"
+ },
+ "feed": {
+  "announcements": [
+   {
+    "kind": "announcement",
+    "id": "20261211-191019",
+    "title": "Marriage announcement",
+    "message": "Rahul is inviting everyone to his wedding 💍",
+    "date": "2027-02-14",
+    "image": "1000509742-removebg-preview.png",
+    "time": 1796996419000,
+    "until": 1802716199000,
+    "type": "event",
+    "keepAfter": 1
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-172551",
+    "title": "ನೋಟಿಸ್ 5:30ಕ್ಕೆ ಟ್ರಿಗರ್ ಆಗುವುದು ನೋಟಿಸ್",
+    "message": "ಎಚ್ಚರ ಐದು ಮೂವತ್ತಕ್ಕೆ ಟ್ರಿಗರ್ ಆಗುವುದು",
+    "date": "",
+    "image": "",
+    "time": 1796990400000,
+    "until": 1797272999000,
+    "type": "notice"
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-171707",
+    "title": "೫.೨೧",
+    "message": "ಸಂಜೆ 5 ಹಾಗೆ 21 ನಿಮಿಷಕ್ಕೆ ನೋಟಿಸ್ಟಿಗರ್ ಆಗುತ್ತದೆ",
+    "date": "",
+    "image": "",
+    "time": 1796989860000,
+    "until": 1797272999000,
+    "type": "notice"
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-171626",
+    "title": "ಸಂಜೆ ೫.೨೦",
+    "message": "ಸಂಜೆ ಐದು ಆಗಿ 20 ನಿಮಿಷಕ್ಕೆ ಟ್ರಿಗರ್ ಆಗುತ್ತದೆ",
+    "date": "2026-12-11",
+    "image": "",
+    "time": 1796989800000,
+    "until": 1797100199000,
+    "type": "event",
+    "keepAfter": 1
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-171301",
+    "title": "ಮಠದ ಹೊಸ ಕಟ್ಟಡ",
+    "message": "ಮಠದ ಹೊಸ ಕಟ್ಟಡಾಗುತ್ತಿದೆ ಆದಕಾರಣ ಸ್ವಯಂ ಸೇವಕರೆಲ್ಲ ಸೇರಬೇಕೆಂದು ವಿನಂತಿಸುತ್ತಿದ್ದೇನೆ",
+    "date": "",
+    "image": "",
+    "time": 1796989381000,
+    "until": 1797272999000,
+    "type": "notice"
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-171025",
+    "title": "ಅತ್ಯಂತ ಮುಖ್ಯ ಸೂಚನೆ",
+    "message": "ಮಠದ ಕಳಶದ ಕಾರ್ಯಕ್ರಮ ನಡೆಯುತ್ತಿದ್ದರಿಂದ ಕಳಸದ ಪೂಜೆಗೆ ಎಲ್ಲ ಭಕ್ತರು ಬರಬೇಕು",
+    "date": "",
+    "image": "1000509742-removebg-preview.png",
+    "time": 1796989225000,
+    "until": 1797272999000,
+    "type": "notice"
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-170735",
+    "title": "ಸೋಮವಾರ ವಿಶೇಷ ಪೂಜೆ",
+    "message": "ವಿಶೇಷ ಪೂಜೆ ಕಾರಣ ಭಕ್ತರೆಲ್ಲರೂ ಆರತಿಗೆ ಬರಬೇಕು",
+    "date": "2026-12-20",
+    "image": "",
+    "time": 1796989055000,
+    "until": 1797877799000,
+    "type": "event",
+    "keepAfter": 1,
+    "attend": true,
+    "edited": 1796989274000
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-170340",
+    "title": "ಮಠದ ಶಿಷ್ಯನಿಗೆ ಶುಭಾಶಯ",
+    "message": "ಮಠದ ಶಿಷ್ಯನಿಗೆ ಗಂಡು ಮಗುವಾಗಿದ್ದರಿಂದ ನಮ್ಮ ಮಠಕ್ಕೆ ಮತ್ತೊಬ್ಬ ಭಕ್ತ ಬೆಳೆದನೆಂದು ತುಂಬಾ ಸಂತೋಷವಾಗಿದೆ.",
+    "date": "2026-12-11",
+    "image": "",
+    "time": 1796988820000,
+    "until": 1797186599000,
+    "type": "event",
+    "endDate": "2026-12-12",
+    "keepAfter": 1,
+    "edited": 1796989120000
+   },
+   {
+    "kind": "announcement",
+    "id": "20261211-170201",
+    "title": "ಭಕ್ತರಿಗೆ ವಿಶೇಷ ಸೂಚನೆ",
+    "message": "ಮಠದಲ್ಲಿ ಕೆಲಸ ನಡೆದಿದ್ದರಿಂದ ಪೂಜೆಯ ಸಮಯ ಬದಲಾಗಿರುತ್ತದೆ.",
+    "date": "2026-12-11",
+    "image": "ShankaranandaSwamiji.jpeg",
+    "time": 1796988721000,
+    "until": 1797445799000,
+    "type": "event",
+    "endDate": "2026-12-15",
+    "keepAfter": 1
+   }
+  ],
+  "photos": []
+ },
+ "at": 1797089186691
+}

@@ -1,0 +1,36 @@
+{
+ "rev": "4959bbf461a4",
+ "bases": [
+  "https://cdn.jsdelivr.net/gh/gokakyaragallmathofficial/shankaranandamrutam-published@main/live/{rev}/",
+  "https://raw.githubusercontent.com/gokakyaragallmathofficial/shankaranandamrutam-published/main/live/{rev}/"
+ ],
+ "photos": "https://raw.githubusercontent.com/gokakyaragallmathofficial/shankaranandamrutam-published/main/site/",
+ "files": {
+  "KavyaLahari.json": "799203295a5ff7a04770764b4ab7b74853ba6611b550d6caa6504eada877de94",
+  "KavyaSudha.json": "8ffa1dde6ea4648d0d4cb29e0928072d05244063d32a6d0be5143e30e317b858",
+  "Kavyamruta.json": "442078a1654de124940185991daca149977d7f49832564a41b547f0ea759055c",
+  "ParampareHadugalu.json": "ba36918300a701e0efef73319e9f86431c007a99fe95472f7823b9aa7d22a160",
+  "Stuti.json": "7556e6a54983a362560891613c458d3b2ba86c74fda0423eaea290c3c87dadf9",
+  "GuruCharitamruta.json": "f5a2a2315da5ec1101aa1d9ac5355ff47a9eb86d5d2e685c404691b42932e7b0",
+  "i18n/mr/GuruCharitamruta.json": "9a226ec43b7796b508e34436c819569c8e6a0ff2f80e74380d86c41a720a09be",
+  "i18n/hi/GuruCharitamruta.json": "614caebf5d086d26afd350efa28381b640401736b84c902bca3f625a9999f40f",
+  "i18n/en/GuruCharitamruta.json": "ac9aa9c7d112926d355d41072eb0301f9a5eb516cba2b58fafdcfcbc42232ae2",
+  "content.json": "dedd3f4fecb083d88d26d9fff7e3e0a452fff10b5383e22149fffae9d0411263",
+  "i18n/mr/content.json": "19b8d921f7dbe7ea8e4f0525512ea52ebfc3985b4f2ff7b00a5516002099e708",
+  "i18n/hi/content.json": "898e7e92fcc34d4957717b83eb989131d0af8bf7d9b0ee999cd30f5077235026",
+  "i18n/en/content.json": "1e42c84a3f129c4d5562b31341608700fd1e9ce8d772299ae00a153e495a1afe",
+  "utsava.json": "5b4253d42cb3dced903de07ce3ae96ae187c9192ba1685742f93fec7a55d1c94",
+  "seva.json": "c06a82a4df5d166748736f4d73d64d8bf0a72525c25c2908109727473af2a62a",
+  "contact.json": "30aca068fd3e3a155eac0c5c250184d46af841bb9b21cd9c8e726d6df4403071",
+  "sankalpa.json": "66e8038af6d9596e252ee5c696a6db64842f56538bfff7bb207339858de80b69",
+  "patrike.json": "385b5349085a61cc1992179eb91e3444a7cd65104aa9b46880371eb9e37114dd",
+  "features.json": "0d57f26ca5692baa4c38275f8b0626e73d93f9ab6a6fdfa79d947dd37b982398",
+  "blessings.json": "0d30a18532f81ca5e1f6ef75e63a9d1e17660a31b1f8d0426136ad09ae0ef0b9",
+  "annadana.json": "cfcc9a7ac775431e08c6e4cf4711c4fde59e89466759352223bc9a42a0301b88"
+ },
+ "feed": {
+  "announcements": [],
+  "photos": []
+ },
+ "at": 1797013632302
+}
